@@ -7,7 +7,7 @@ test_roadmap_layout.py — roadmap（render_frameworks2.render_roadmap）のバ�
 """
 from pptx.enum.shapes import MSO_SHAPE, MSO_SHAPE_TYPE
 
-import slidegen  # 全 render_* を登録
+import slidegen  # noqa: F401  全 render_* を登録
 from slidegen.parser import parse
 from slidegen.render import build
 from slidegen.render_frameworks2 import _roadmap_pack

@@ -78,7 +78,8 @@ def _parse_one(text: str) -> Slide:
             title = _strings(s)
             cur_block = Block(
                 title=title[0] if title else "",
-                highlight=("highlight" in s.split()),
+                # 引用符の外にある highlight だけを見る（タイトル中の単語 "highlight" で誤判定しない）
+                highlight=("highlight" in _STR.sub(" ", s).split()),
             )
             slide.blocks.append(cur_block)
         elif ind >= 4 and cur_block is not None:

@@ -6,7 +6,7 @@ test_waterfall_clamp.py — waterfall（render_data_support.render_waterfall）�
 """
 from pptx.util import Inches
 
-import slidegen  # 全 render_* を登録
+import slidegen  # noqa: F401  全 render_* を登録
 from slidegen.render import build, SLIDE_H
 from slidegen.parser import Slide, Block
 

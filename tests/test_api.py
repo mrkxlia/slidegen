@@ -7,7 +7,6 @@ test_api.py — バックエンド用 public API（slidegen/api.py）のテス�
 import io
 import pathlib
 
-import pytest
 from pptx import Presentation
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent

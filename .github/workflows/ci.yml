@@ -17,6 +17,9 @@ jobs:
         with:
           enable-cache: true
 
+      - name: Lint (未使用の変数・import の混入を防ぐ)
+        run: uvx ruff@0.15.20 check --select F,B007 slidegen tools tests
+
       - name: Python tests (本体 + DSL リファレンス整合ガード)
         run: uv run --extra dev pytest tests/ -q
 

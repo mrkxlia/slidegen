@@ -380,10 +380,8 @@ def render_timeline(slide, data: Slide, theme):
         label_h = Inches(0.5)
         if up:
             ly = line_y - Inches(1.5)
-            dy = line_y - Inches(0.55)
         else:
             ly = line_y + Inches(1.0)
-            dy = line_y + Inches(0.25)
         # 時点（強）— ラベル幅を端で縮めて境界からはみ出さないようにする
         label_w = Inches(2.8)
         lx = cx - label_w/2
@@ -853,7 +851,7 @@ def render_logic_tree(slide, data: Slide, theme):
         ln.line.width = Pt(1.5)
 
     kids_of = {}
-    for b, lv, _ in order:
+    for b, _lv, _ in order:
         p = parent_of.get(b.title)
         if p and p in pos:
             kids_of.setdefault(p, []).append(b.title)

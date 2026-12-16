@@ -120,7 +120,7 @@ def step_init(args):
             new_text = text.replace(marker,
                 f"{marker}\nfrom . import render_{args.name}  # noqa: F401")
             init_path.write_text(new_text, encoding="utf-8")
-            print(f"  ✓ __init__.py に登録")
+            print("  ✓ __init__.py に登録")
         else:
             print(f"  ! __init__.py に手動で 'from . import render_{args.name}' を追加してください")
 

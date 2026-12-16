@@ -24,7 +24,7 @@ import pathlib
 import pytest
 from pptx.util import Length
 
-import slidegen  # 全 render_* を登録
+import slidegen  # noqa: F401  全 render_* を登録
 from slidegen.render import RENDERERS, build
 from slidegen.parser import Slide, Block
 
