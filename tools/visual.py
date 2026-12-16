@@ -136,7 +136,7 @@ def main():
                 shutil.copy(im, out_dir / im.name)
 
     print(CHECKLIST)
-    print(f"→ 確認してOKなら次のタスクへ。修正があれば記法/レンダラを直して再実行。")
+    print("→ 確認してOKなら次のタスクへ。修正があれば記法/レンダラを直して再実行。")
 
 
 if __name__ == "__main__":

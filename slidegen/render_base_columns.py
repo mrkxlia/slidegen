@@ -73,7 +73,6 @@ def render_columns_with_header(slide, data: Slide, theme):
                  align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.MIDDLE)
         y += band_h + Inches(0.25)
 
-    avail_h = bottom - y
     gap = Inches(0.3)
     cw = columns_geometry(CONTENT_W, n, gap)
 

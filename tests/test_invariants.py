@@ -23,16 +23,14 @@ test_invariants.py — 第1層：構造インバリアントの自動テスト
      F1. 使用されているフォント名が theme.font / theme.font_light / theme.font_mono 以外を含まない
 """
 from __future__ import annotations
-import sys, os, pathlib
-from collections import Counter
+import sys, pathlib
 
 import pytest
-from pptx import Presentation
 from pptx.enum.shapes import MSO_SHAPE_TYPE
 from pptx.util import Pt
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-import slidegen
+import slidegen  # noqa: F401  型登録
 from slidegen.theme import Theme, DEFAULT_THEME
 from slidegen.parser import parse
 from slidegen.render import build

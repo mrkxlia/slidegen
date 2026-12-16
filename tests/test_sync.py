@@ -3,11 +3,8 @@ test_sync.py — 手編集同期（sync.py）のテスト。
 
 生成→編集→検出→反映 のループが壊れないことを保証する。
 """
-import io
-import pytest
-from pptx import Presentation
 
-import slidegen  # 型登録
+import slidegen  # noqa: F401  型登録
 from slidegen.parser import parse
 from slidegen.render import build
 from slidegen import sync

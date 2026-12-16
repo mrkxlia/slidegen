@@ -71,3 +71,10 @@ def test_reserved_keyword_at_top_level_still_sets_slide_prop():
     text = 'slide title\n  source "矢野経済研究所"\n'
     slide = parse(text)[0]
     assert slide.props["source"] == "矢野経済研究所"
+
+
+def test_col_highlight_word_inside_title_is_not_flag():
+    text = 'slide columns_with_header\n  col "Project highlight summary"\n  col "b" highlight\n'
+    slide = parse(text)[0]
+    assert slide.blocks[0].highlight is False
+    assert slide.blocks[1].highlight is True

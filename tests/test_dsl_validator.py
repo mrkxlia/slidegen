@@ -10,7 +10,7 @@ import pathlib
 import subprocess
 import sys
 
-import slidegen
+import slidegen  # noqa: F401  型登録
 from slidegen.parser import parse
 from slidegen.render import RENDERERS
 from slidegen.dsl_validator import validate

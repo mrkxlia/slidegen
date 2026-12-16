@@ -59,8 +59,6 @@ def render_hero_canvas(slide, data: Slide, theme):
     on_bg = "on_main" if bg == "main" else "ink"
     accent_on_bg = "on_main" if bg == "main" else "accent"
 
-    cx = SLIDE_W / 2
-
     if mode == "fact":
         number = data.props.get("number", "")
         caption = data.props.get("caption", "")
